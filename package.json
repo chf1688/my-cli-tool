@@ -1,0 +1,27 @@
+{
+  "name": "my-cli-tool",
+  "version": "1.0.0",
+  "description": "A simple CLI tool built with Node.js",
+  "type": "module",
+  "bin": {
+    "my-cli": "./bin/index.js"
+  },
+  "files": [
+    "bin",
+    "lib"
+  ],
+  "scripts": {
+    "start": "node bin/index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "cli",
+    "tool",
+    "nodejs"
+  ],
+  "author": "chf1688",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
